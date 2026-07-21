@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Red Background -->
+  <rect width="512" height="512" rx="110" fill="#E50914"></rect>
+
+  <!-- Open Black Border -->
+  <path d="M120 96 H390 Q430 96 430 136 V190" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <path d="M120 96 Q80 96 80 136 V376 Q80 416 120 416 H290" fill="none" stroke="#000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <!-- Smaller Centered J -->
+  <path d="
+      M300 145
+      V285
+      C300 338 266 370 214 370
+      C167 370 135 340 135 295
+      H180
+      C180 317 192 330 212 330
+      C234 330 248 315 248 285
+      V145
+      Z" fill="#FFF"></path>
+</svg>
