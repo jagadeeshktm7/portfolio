@@ -1,5 +1,5 @@
 import React from 'react';
-import stackImage from '../assets/about/jagadeesh-avatar.png';
+import stackImage from '../assets/about/Jagadeesh-avatar.png';
 import { aboutContent } from '../data/portfolioData';
 
 // Tech stack SVG icons rendered inline for crisp rendering
