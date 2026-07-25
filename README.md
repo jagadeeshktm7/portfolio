@@ -1,24 +1,26 @@
-# 🌐 Personal Portfolio Website
+# 🌐 Jagadeeshwaran M - Personal Portfolio
 
-Welcome to my personal portfolio! This website showcases my skills, projects, education, certifications, and experience as a Computer Science Engineering student and aspiring Full Stack Developer.
+Welcome to my personal portfolio repository! This portfolio showcases my skills, projects, technical expertise, education, certifications, and experience as a Computer Science Engineering student passionate about building modern web applications.
 
-## 🚀 Live Portfolio
+## 🚀 Live Demo
 
-🔗 **Portfolio:** https://jagadportfolio.netlify.app/
+🌍 **Portfolio:** https://jagadportfolio.netlify.app/
 
-## 📌 About
+## 👨‍💻 About Me
 
-This portfolio highlights:
+Hi, I'm **Jagadeeshwaran M**, a B.Tech Computer Science and Engineering student passionate about Full Stack Web Development. I enjoy building responsive, user-friendly web applications and continuously improving my development skills through real-world projects.
 
-- 👨‍💻 About Me
-- 💼 Featured Projects
-- 🛠️ Technical Skills
-- 🎓 Education
-- 📜 Certifications
-- 📄 Resume
-- 📞 Contact Information
+## ✨ Features
 
-It is designed to provide recruiters and collaborators with a quick overview of my work and technical background.
+- Responsive Design
+- Modern UI/UX
+- Smooth Navigation
+- Project Showcase
+- Skills Section
+- Education & Certifications
+- Resume Download
+- Contact Form
+- Fast Performance with Vite
 
 ## 🛠️ Tech Stack
 
@@ -29,35 +31,39 @@ It is designed to provide recruiters and collaborators with a quick overview of 
 - HTML5
 - CSS3
 
-### Tools
+### Tools & Platforms
 - Git
 - GitHub
 - VS Code
 - Netlify
 
-## ✨ Features
+## 📂 Project Structure
 
-- Responsive design
-- Modern UI/UX
-- Fast performance with Vite
-- Project showcase
-- Skills section
-- Resume download
-- Contact section
-- Smooth navigation
+```text
+portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── vite.config.js
+```
 
-## 📂 Getting Started
+## ⚙️ Installation
 
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<your-github-username>/<repository-name>.git
+git clone https://github.com/jagadeeshktm7/portfolio.git
 ```
 
 ### Navigate to the project
 
 ```bash
-cd <repository-name>
+cd portfolio
 ```
 
 ### Install dependencies
@@ -66,7 +72,7 @@ cd <repository-name>
 npm install
 ```
 
-### Run the development server
+### Start the development server
 
 ```bash
 npm run dev
@@ -78,7 +84,7 @@ Open your browser and visit:
 http://localhost:5173
 ```
 
-## 📦 Build for Production
+## 📦 Production Build
 
 ```bash
 npm run build
@@ -86,27 +92,29 @@ npm run build
 
 ## 🚀 Deployment
 
-This portfolio is deployed on **Netlify**.
+This portfolio is deployed using **Netlify**.
 
-Live Website:
-**https://jagadportfolio.netlify.app/**
+**Live Website**
 
-## 📸 Preview
+👉 https://jagadportfolio.netlify.app/
 
-Visit the live website to explore the complete portfolio:
+## 📬 Connect With Me
 
-👉 **https://jagadportfolio.netlify.app/**
+📧 **Email:** jagadeeshktm7@gmail.com
 
-## 🤝 Connect With Me
+💼 **LinkedIn:**  
+https://www.linkedin.com/in/jagadeeshwaran-m-52146b330/
 
-- 🌐 Portfolio: https://jagadportfolio.netlify.app/
-- 💼 LinkedIn: *(Add your LinkedIn URL)*
-- 📧 Email: *(Add your Email)*
+🐙 **GitHub:**  
+https://github.com/jagadeeshktm7
+
+🌐 **Portfolio:**  
+https://jagadportfolio.netlify.app/
 
 ## ⭐ Support
 
-If you like this project, consider giving it a ⭐ on GitHub.
+If you like this project, please consider giving it a ⭐ on GitHub. Your support is greatly appreciated!
 
 ---
 
-Made with ❤️ using React + Vite
+### Made with ❤️ using React + Vite
