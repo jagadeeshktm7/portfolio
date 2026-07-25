@@ -1,16 +1,112 @@
-# React + Vite
+# 🌐 Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio! This website showcases my skills, projects, education, certifications, and experience as a Computer Science Engineering student and aspiring Full Stack Developer.
 
-Currently, two official plugins are available:
+## 🚀 Live Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Portfolio:** https://jagadportfolio.netlify.app/
 
-## React Compiler
+## 📌 About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio highlights:
 
-## Expanding the ESLint configuration
+- 👨‍💻 About Me
+- 💼 Featured Projects
+- 🛠️ Technical Skills
+- 🎓 Education
+- 📜 Certifications
+- 📄 Resume
+- 📞 Contact Information
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+It is designed to provide recruiters and collaborators with a quick overview of my work and technical background.
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Netlify
+
+## ✨ Features
+
+- Responsive design
+- Modern UI/UX
+- Fast performance with Vite
+- Project showcase
+- Skills section
+- Resume download
+- Contact section
+- Smooth navigation
+
+## 📂 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/<your-github-username>/<repository-name>.git
+```
+
+### Navigate to the project
+
+```bash
+cd <repository-name>
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 🚀 Deployment
+
+This portfolio is deployed on **Netlify**.
+
+Live Website:
+**https://jagadportfolio.netlify.app/**
+
+## 📸 Preview
+
+Visit the live website to explore the complete portfolio:
+
+👉 **https://jagadportfolio.netlify.app/**
+
+## 🤝 Connect With Me
+
+- 🌐 Portfolio: https://jagadportfolio.netlify.app/
+- 💼 LinkedIn: *(Add your LinkedIn URL)*
+- 📧 Email: *(Add your Email)*
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
+
+---
+
+Made with ❤️ using React + Vite
