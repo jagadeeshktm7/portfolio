@@ -20,11 +20,7 @@ const Navbar = () => {
 
   const navLinks = ['Home', 'About', 'Skills', 'Projects', 'Contact'];
 
-<<<<<<< HEAD
-  const hireMeMailto = `mailto: jagadeeshktm7@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Jagadeeshwaran M,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,`;
-=======
   const hireMeMailto = `mailto:jagadeeshktm7@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Jagadeeshwaran M,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,`;
->>>>>>> a4c2215 (Fix contact email and add new projects)
 
   return (
     <nav 
