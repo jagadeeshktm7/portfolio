@@ -8,8 +8,8 @@ export const personalInfo = {
   name: "Jagadeeshwaran M",
   firstName: "Jagadeeshwaran M",
   brandName: "Jagadeeshwaran M",
-  title: "Mern Stack Developer",
-  location: "Banglore,Karnataka, India",
+  title: "MERN Stack Developer",
+  location: "Chennai,Tamilnadu, India",
   phone: "+91 93608-51614",
   emails: {
     primary: "jagadeeshktm7@gmail.com",
@@ -148,9 +148,9 @@ export const leadershipList = [
 // Brand New Internships Data
 export const internshipsList = [
   {
-    organization: "Innoknowvex Edutech Pvt Ltd, Bengaluru",
+    organization: "Innoknowvex Edutech Pvt Ltd, Bangalore",
     role: "Full Stack Web Development (MERN) Intern",
-    duration: "July 2026 – October 2026 (Ongoing)",
+    duration: "July 2026 – October 2026 ",
     skills: ["Full Stack Development", "REST APIs", "Team Collaboration", "Agile Practices"],
     tech: ["MongoDB", "Express.js", "React", "Node.js"],
   },
@@ -203,9 +203,42 @@ export const projects = [
     },
     isFlagship: false,
   },
+    {
+    id: "labxry",
+    number: "03",
+    badge: "In Progress",
+    title: "Labxry: MLT AI MCQ App",
+    description:
+      "An MCQ app for medical lab students. It uses the Gemini API and a RAG pipeline over a medical microbiology textbook.",
+    techTags: ["Gemini API", "RAG", "MongoDB Atlas"],
+    links: { github: null },
+    isFlagship: false,
+  },
+  {
+    id: "room-booking",
+    number: "04",
+    badge: "Team Project",
+    title: "Room & Resource Booking System",
+    description:
+      "A course project by a 4-member team for booking rooms and halls, with booking conflict detection.",
+    techTags: ["React", "Node.js", "Express", "MongoDB"],
+    links: { github: "https://github.com/jagadeeshktm7/CoWork-System" },
+    isFlagship: false,
+  },
+  {
+    id: "philanthro-heaven",
+    number: "05",
+    badge: "Final Year Project",
+    title: "Philanthro Heaven",
+    description:
+      "An AI-assisted platform that connects charities with people in need. Currently being built.",
+    techTags: ["Django", "MySQL", "React"],
+    links: { github: null },
+    isFlagship: false,
+  },
   {
     id: "photo-frame-shop",
-    number: "03",
+    number: "06",
     badge: null,
     title: "Photo Frame Shop Website",
     description:
